@@ -22,3 +22,8 @@ Technology: C#, Web scraping, SQL, DBeaver, PostgreSQL, Power Bi, DAX.
 
 ### Dashboard
 
+<img width="610" height="456" alt="p1" src="https://github.com/user-attachments/assets/e09b8f5f-44a6-4b59-95e7-4b58af378e7f" />
+
+<img width="610" height="458" alt="p2" src="https://github.com/user-attachments/assets/9c98265e-9202-4715-85ac-b8cb9532af9b" />
+
+<img width="610" height="456" alt="p3" src="https://github.com/user-attachments/assets/3f3dbf55-5b44-4e67-b2c2-7f247061cea1" />
