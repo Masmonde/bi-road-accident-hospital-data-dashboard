@@ -1,5 +1,5 @@
 # BDMS PHUKET ROAD ACCIDENT & HOSPITAL INSIGHTS
-View the Interactive Dashboard on Power Bi Public  (https://app.powerbi.com/view?r=eyJrIjoiNzhmMzI3MmEtNDIzYi00ZGMyLWFmZWItZjZlNzNhN2NjYzM4IiwidCI6IjhlNjM0ZTY3LTlkNjYtNDZkMi1hNTI5LWUxYjcwOGM1ZDhiYyIsImMiOjEwfQ%3D%3D)
+View the Interactive Dashboard on Power Bi Public  ('https://app.powerbi.com/view?r=eyJrIjoiNzhmMzI3MmEtNDIzYi00ZGMyLWFmZWItZjZlNzNhN2NjYzM4IiwidCI6IjhlNjM0ZTY3LTlkNjYtNDZkMi1hNTI5LWUxYjcwOGM1ZDhiYyIsImMiOjEwfQ%3D%3D')
 
 ## Project Overview
 นี่เป็นโครงการฝึกงานที่ได้รับมอบหมายจากโรงพยาบาลกรุงเทพภูเก็ต โดยมีวัตถุประสงค์เพื่อวิเคราะห์จำนวนผู้ป่วยจากอุบัติเหตุบนท้องถนนในจังหวัดภูเก็ตที่เข้ารับการรักษากับโรงพยาบาลในเครือของจังหวัดภูเก็ต เปรียบเทียบกับจำนวนผู้ประสบอุบัติเหตุทั้งหมด เพื่อใช้เป็นข้อมูลประกอบการวางแผนด้านการรักษาและพัฒนาแผนโปรโมชั่นการให้บริการ ทั้งนี้ โครงการดังกล่าวเป็นโครงการต่อเนื่อง โดยทางโรงพยาบาลจะมีการขยายการวิเคราะห์ไปยังกลุ่มผู้ป่วยประเภทอื่นในอนาคต
